@@ -1,0 +1,9 @@
+#crear dependencias
+
+cmake -B build -G "MinGW Makefiles"
+
+#compilar proyecto
+cmake --build build
+
+#correr programa
+./build/Sala_Urgencias.exe
