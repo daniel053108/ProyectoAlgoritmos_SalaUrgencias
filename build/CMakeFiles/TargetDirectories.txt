@@ -42,3 +42,12 @@ C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgor
 C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install.dir
 C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/local.dir
 C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-build/raylib/external/glfw/src/CMakeFiles/install/strip.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/src.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/package.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/package_source.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/edit_cache.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/rebuild_cache.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/list_install_components.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/install.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/install/local.dir
+C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/CMakeFiles/install/strip.dir

@@ -25,6 +25,7 @@ typedef struct _Worker{
 typedef struct _Shift{
     List doctors;
     List nurses; 
+    char* range[2];
 }Shift;
 
 typedef struct _Day{
@@ -36,4 +37,5 @@ typedef struct _Schedule{
     Day days[7];
 }Schedule;
 
-Shift bank;
+
+

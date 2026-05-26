@@ -232,6 +232,19 @@ update_mappings/fast:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
 .PHONY : update_mappings/fast
 
+#=============================================================================
+# Target rules for targets named src
+
+# Build rule for target.
+src: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 src
+.PHONY : src
+
+# fast build rule for target.
+src/fast:
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\src.dir\build.make src/CMakeFiles/src.dir/build
+.PHONY : src/fast
+
 main.obj: main.c.obj
 .PHONY : main.obj
 
@@ -274,6 +287,7 @@ help:
 	@echo ... Sala_Urgencias
 	@echo ... glfw
 	@echo ... raylib
+	@echo ... src
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s

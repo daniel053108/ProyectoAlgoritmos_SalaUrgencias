@@ -1,16 +1,19 @@
 #include "utils.h"
 
-void initShift(Shift* _shift){
+void initShift(Shift* _shift, char* rangeStart, char* rangeEnd){
     initList(&_shift->doctors, "Doctores");
     initList(&_shift->nurses, "Enfermeros");
+    _shift->range[0] = rangeStart;
+    _shift->range[1] = rangeEnd;
 }
 
 void initDay(Day* _day, NameDay _nameDay){
     _day->day = _nameDay;
-    initShift(&_day->dayShifts[0]);
-    initShift(&_day->dayShifts[1]);
-    initShift(&_day->dayShifts[2]);
+    initShift(&_day->dayShifts[0], "0:00", "8:00");
+    initShift(&_day->dayShifts[1], "8:00", "16:00");
+    initShift(&_day->dayShifts[2], "16:00", "24:00");
 }
+
 int initSchedule(Schedule* _schedule, int _cantDays){
     if(_cantDays > 7 || _cantDays <= 0){
         return 0;
@@ -45,21 +48,34 @@ char* printNameDay(NameDay name){
     }
 }
 
-void initWorker(Worker* _worker){
+char* printNameWorkerType(WorkerType type){
+    switch (type)
+    {
+        case 0:
+            return "Enfermero";
+        case 1:
+            return "Doctor";
+        default:
+            break;
+    }
+}
+
+void initWorker(Worker* _worker, WorkerType type){
     _worker->name = "prueba";
     _worker->remaining_shift = 5;
+    _worker->type = type;
 }
 
 void initBank(Shift* _bank, int _cantDoctors, int _cantNurses){
-    initShift(_bank);
+    initShift(_bank, "0:00", "0:00");
     for(int i = 0; i < _cantDoctors; i++){
         Worker* doctor = (Worker*)malloc(sizeof(Worker));
-        initWorker(doctor);
+        initWorker(doctor, Doctor);
         addNode(&_bank->doctors, doctor);
     }
     for(int i = 0; i < _cantNurses; i++){
         Worker* nurse = (Worker*)malloc(sizeof(Worker));
-        initWorker(nurse);
+        initWorker(nurse, Enfermero);
         addNode(&_bank->nurses, nurse);
     }
 }

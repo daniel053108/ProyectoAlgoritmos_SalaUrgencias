@@ -2612,8 +2612,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko"
+      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla"
+      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -2622,13 +2622,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko'
+        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla'
         
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_84193/fast
-        make  -f CMakeFiles\\cmTC_84193.dir\\build.make CMakeFiles/cmTC_84193.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko'
-        Building C object CMakeFiles/cmTC_84193.dir/CMakeCCompilerABI.c.obj
-        C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c
+        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_eab4b/fast
+        make  -f CMakeFiles\\cmTC_eab4b.dir\\build.make CMakeFiles/cmTC_eab4b.dir/build
+        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla'
+        Building C object CMakeFiles/cmTC_eab4b.dir/CMakeCCompilerABI.c.obj
+        C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=cc
         Target: x86_64-w64-mingw32
@@ -2636,8 +2636,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib
         gcc version 16.1.0 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\'
-         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_84193.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccce78Ou.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\'
+         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_eab4b.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccUzjwVH.s
         GNU C23 (GCC) version 16.1.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 16.1.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
@@ -2652,14 +2652,14 @@ events:
          C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include
         End of search list.
         Compiler executable checksum: 8a982ec85e01dbe37739a0ea63d0f848
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\'
-         as -v -o CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccce78Ou.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\'
+         as -v -o CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccUzjwVH.s
         GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
         COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
         LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.'
-        Linking C executable cmTC_84193.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_84193.dir\\link.txt --verbose=1
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.'
+        Linking C executable cmTC_eab4b.exe
+        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_eab4b.dir\\link.txt --verbose=1
         Using built-in specs.
         COLLECT_GCC=cc
         COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe
@@ -2670,16 +2670,16 @@ events:
         gcc version 16.1.0 (GCC) 
         COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
         LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_84193.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_84193.'
-         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_84193.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_84193.dir/objects.a --no-whole-archive --out-implib libcmTC_84193.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_eab4b.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_eab4b.'
+         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_eab4b.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_eab4b.dir/objects.a --no-whole-archive --out-implib libcmTC_eab4b.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
         collect2 version 16.1.0
-        C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_84193.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_84193.dir/objects.a --no-whole-archive --out-implib libcmTC_84193.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_eab4b.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_eab4b.dir/objects.a --no-whole-archive --out-implib libcmTC_eab4b.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
         GNU ld (GNU Binutils) 2.46.0.20260210
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_84193.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_84193.'
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_84193.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_84193.dir/objects.a @CMakeFiles\\cmTC_84193.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\cc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_84193.dir/objects.a -Wl,--no-whole-archive -o cmTC_84193.exe -Wl,--out-implib,libcmTC_84193.dll.a -Wl,--major-image-version,0,--minor-image-version,0
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_eab4b.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_eab4b.'
+        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_eab4b.dir/objects.a
+        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_eab4b.dir/objects.a @CMakeFiles\\cmTC_eab4b.dir\\objects1.rsp
+        C:\\w64devkit\\bin\\cc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_eab4b.dir/objects.a -Wl,--no-whole-archive -o cmTC_eab4b.exe -Wl,--out-implib,libcmTC_eab4b.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla'
         
       exitCode: 0
   -
@@ -2712,13 +2712,13 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko']
+        ignore line: [Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_84193/fast]
-        ignore line: [make  -f CMakeFiles\\cmTC_84193.dir\\build.make CMakeFiles/cmTC_84193.dir/build]
-        ignore line: [make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-hlepko']
-        ignore line: [Building C object CMakeFiles/cmTC_84193.dir/CMakeCCompilerABI.c.obj]
-        ignore line: [C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_eab4b/fast]
+        ignore line: [make  -f CMakeFiles\\cmTC_eab4b.dir\\build.make CMakeFiles/cmTC_eab4b.dir/build]
+        ignore line: [make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-wj2xla']
+        ignore line: [Building C object CMakeFiles/cmTC_eab4b.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=cc]
         ignore line: [Target: x86_64-w64-mingw32]
@@ -2726,8 +2726,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib]
         ignore line: [gcc version 16.1.0 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\']
-        ignore line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_84193.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccce78Ou.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\']
+        ignore line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_eab4b.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccUzjwVH.s]
         ignore line: [GNU C23 (GCC) version 16.1.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 16.1.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
@@ -2742,8 +2742,8 @@ events:
         ignore line: [ C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 8a982ec85e01dbe37739a0ea63d0f848]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\']
-        ignore line: [ as -v -o CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccce78Ou.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\']
+        ignore line: [ as -v -o CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccUzjwVH.s]
         ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
         ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
         ignore line: [C:/w64devkit/bin/../libexec/gcc/]
@@ -2751,9 +2751,9 @@ events:
         ignore line: [C:/w64devkit/bin/../lib/gcc/]
         ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_84193.dir\\CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_84193.exe]
-        ignore line: [C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_84193.dir\\link.txt --verbose=1]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_eab4b.dir\\CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_eab4b.exe]
+        ignore line: [C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_eab4b.dir\\link.txt --verbose=1]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=cc]
         ignore line: [COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe]
@@ -2768,15 +2768,15 @@ events:
         ignore line: [C:/w64devkit/bin/../lib/gcc/]
         ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
         ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_84193.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_84193.']
-        link line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_84193.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_84193.dir/objects.a --no-whole-archive --out-implib libcmTC_84193.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_eab4b.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_eab4b.']
+        link line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_eab4b.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_eab4b.dir/objects.a --no-whole-archive --out-implib libcmTC_eab4b.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
           arg [C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe] ==> ignore
           arg [--sysroot=C:/w64devkit/bin/../../w64devkit] ==> ignore
           arg [-m] ==> ignore
           arg [i386pep] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_84193.exe] ==> ignore
+          arg [cmTC_eab4b.exe] ==> ignore
           arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o]
           arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
           arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0]
@@ -2785,10 +2785,10 @@ events:
           arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..]
           arg [-v] ==> ignore
           arg [--whole-archive] ==> ignore
-          arg [CMakeFiles\\cmTC_84193.dir/objects.a] ==> ignore
+          arg [CMakeFiles\\cmTC_eab4b.dir/objects.a] ==> ignore
           arg [--no-whole-archive] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_84193.dll.a] ==> ignore
+          arg [libcmTC_eab4b.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -2810,7 +2810,313 @@ events:
           arg [-lkernel32] ==> lib [kernel32]
           arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
         ignore line: [collect2 version 16.1.0]
-        ignore line: [C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_84193.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_84193.dir/objects.a --no-whole-archive --out-implib libcmTC_84193.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+        ignore line: [C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_eab4b.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_eab4b.dir/objects.a --no-whole-archive --out-implib libcmTC_eab4b.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+        linker tool for 'C': C:/w64devkit/bin/ld.exe
+        remove lib [msvcrt]
+        remove lib [msvcrt]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o] ==> [C:/w64devkit/lib/crt2.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
+        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+        coll
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/w64devkit/share/cmake-4.3/Modules/"
+    found: "C:/w64devkit/share/cmake-4.3/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
+        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
+        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
+        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\w64devkit\\bin"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Program Files\\Java\\jdk-24\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
+        - "C:\\Program Files (x86)\\Steel Bank Common Lisp\\"
+        - "C:\\Program Files\\swipl\\bin"
+        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\PostgreSQL\\17\\bin"
+        - "C:\\Program Files\\PostgreSQL\\16\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin"
+        - "C:\\Program Files\\PuTTY\\"
+        - "C:\\Users\\jdani\\.cargo\\bin"
+        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\jdani\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\ghcup\\bin"
+        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
+        - "C:\\Program Files\\swipl\\bin"
+        - "C:\\Users\\jdani\\AppData\\Roaming\\npm"
+        - "c:\\Users\\jdani\\.vscode\\extensions\\vscjava.vscode-java-debug-0.59.0\\bundled\\scripts\\noConfigScripts"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Sala_Urgencias"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: C:/w64devkit/bin/cc.exe 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.exe"
+      
+      The C compiler identification is GNU, found in:
+        C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/4.3.2/CompilerIdC/a.exe
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye"
+      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye'
+        
+        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_b974e/fast
+        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye'
+        make  -f CMakeFiles\\cmTC_b974e.dir\\build.make CMakeFiles/cmTC_b974e.dir/build
+        make[2]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye'
+        Building C object CMakeFiles/cmTC_b974e.dir/CMakeCCompilerABI.c.obj
+        C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=cc
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.1.0 (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\'
+         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_b974e.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccer0Tn6.s
+        GNU C23 (GCC) version 16.1.0 (x86_64-w64-mingw32)
+        	compiled by GNU C version 16.1.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include"
+        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed"
+        ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include
+         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed
+         C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include
+        End of search list.
+        Compiler executable checksum: 8a982ec85e01dbe37739a0ea63d0f848
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\'
+         as -v -o CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccer0Tn6.s
+        GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.'
+        Linking C executable cmTC_b974e.exe
+        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_b974e.dir\\link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=cc
+        COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe
+        Target: x86_64-w64-mingw32
+        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
+        Thread model: posix
+        Supported LTO compression algorithms: zlib
+        gcc version 16.1.0 (GCC) 
+        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
+        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b974e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b974e.'
+         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_b974e.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_b974e.dir/objects.a --no-whole-archive --out-implib libcmTC_b974e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        collect2 version 16.1.0
+        C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_b974e.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_b974e.dir/objects.a --no-whole-archive --out-implib libcmTC_b974e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
+        GNU ld (GNU Binutils) 2.46.0.20260210
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b974e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b974e.'
+        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_b974e.dir/objects.a
+        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_b974e.dir/objects.a @CMakeFiles\\cmTC_b974e.dir\\objects1.rsp
+        C:\\w64devkit\\bin\\cc.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_b974e.dir/objects.a -Wl,--no-whole-archive -o cmTC_b974e.exe -Wl,--out-implib,libcmTC_b974e.dll.a -Wl,--major-image-version,0,--minor-image-version,0
+        make[2]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye'
+        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include]
+          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
+          add: [C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include]
+        end of search list found
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include]
+        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
+        collapse include dir [C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include] ==> [C:/w64devkit/include]
+        implicit include dirs: [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed;C:/w64devkit/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye']
+        ignore line: []
+        ignore line: [Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_b974e/fast]
+        ignore line: [make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye']
+        ignore line: [make  -f CMakeFiles\\cmTC_b974e.dir\\build.make CMakeFiles/cmTC_b974e.dir/build]
+        ignore line: [make[2]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-8l1mye']
+        ignore line: [Building C object CMakeFiles/cmTC_b974e.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [C:\\w64devkit\\bin\\cc.exe   -v -o CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=cc]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.1.0 (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\']
+        ignore line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles\\cmTC_b974e.dir\\ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccer0Tn6.s]
+        ignore line: [GNU C23 (GCC) version 16.1.0 (x86_64-w64-mingw32)]
+        ignore line: [	compiled by GNU C version 16.1.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include"]
+        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed"]
+        ignore line: [ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include]
+        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
+        ignore line: [ C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 8a982ec85e01dbe37739a0ea63d0f848]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\']
+        ignore line: [ as -v -o CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccer0Tn6.s]
+        ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_b974e.dir\\CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_b974e.exe]
+        ignore line: [C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_b974e.dir\\link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=cc]
+        ignore line: [COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe]
+        ignore line: [Target: x86_64-w64-mingw32]
+        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib]
+        ignore line: [gcc version 16.1.0 (GCC) ]
+        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
+        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
+        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
+        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_b974e.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_b974e.']
+        link line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_b974e.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_b974e.dir/objects.a --no-whole-archive --out-implib libcmTC_b974e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+          arg [C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe] ==> ignore
+          arg [--sysroot=C:/w64devkit/bin/../../w64devkit] ==> ignore
+          arg [-m] ==> ignore
+          arg [i386pep] ==> ignore
+          arg [-Bdynamic] ==> search dynamic
+          arg [-o] ==> ignore
+          arg [cmTC_b974e.exe] ==> ignore
+          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o]
+          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
+          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0]
+          arg [-LC:/w64devkit/bin/../lib/gcc] ==> dir [C:/w64devkit/bin/../lib/gcc]
+          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib]
+          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..]
+          arg [-v] ==> ignore
+          arg [--whole-archive] ==> ignore
+          arg [CMakeFiles\\cmTC_b974e.dir/objects.a] ==> ignore
+          arg [--no-whole-archive] ==> ignore
+          arg [--out-implib] ==> ignore
+          arg [libcmTC_b974e.dll.a] ==> ignore
+          arg [--major-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [--minor-image-version] ==> ignore
+          arg [0] ==> ignore
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lpthread] ==> lib [pthread]
+          arg [-ladvapi32] ==> lib [advapi32]
+          arg [-lshell32] ==> lib [shell32]
+          arg [-luser32] ==> lib [user32]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [-lmingw32] ==> lib [mingw32]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lmingwex] ==> lib [mingwex]
+          arg [-lmsvcrt] ==> lib [msvcrt]
+          arg [-lkernel32] ==> lib [kernel32]
+          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
+        ignore line: [collect2 version 16.1.0]
+        ignore line: [C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_b974e.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_b974e.dir/objects.a --no-whole-archive --out-implib libcmTC_b974e.dll.a --major-image-version 0 --minor-image-version 0 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
         linker tool for 'C': C:/w64devkit/bin/ld.exe
         remove lib [msvcrt]
         remove lib [msvcrt]
@@ -2837,1570 +3143,4 @@ events:
     message: |
       Running the C compiler's linker: "C:/w64devkit/bin/ld.exe" "-v"
       GNU ld (GNU Binutils) 2.46.0.20260210
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompiler.cmake:54 (find_program)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    mode: "program"
-    variable: "CMAKE_CXX_COMPILER"
-    description: "CXX compiler"
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "c++"
-      - "g++"
-      - "cl"
-      - "bcc"
-      - "icx"
-      - "clang++"
-    candidate_directories:
-      - "C:/w64devkit/bin/"
-    searched_directories:
-      - "C:/w64devkit/bin/c++.com"
-    found: "C:/w64devkit/bin/c++.exe"
-    search_context:
-      ENV{PATH}:
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\w64devkit\\bin"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Java\\jdk-24\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp\\"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\Program Files\\PostgreSQL\\17\\bin"
-        - "C:\\Program Files\\PostgreSQL\\16\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin"
-        - "C:\\Program Files\\PuTTY\\"
-        - "C:\\Users\\jdani\\.cargo\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\ghcup\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Users\\jdani\\AppData\\Roaming\\npm"
-        - "c:\\Users\\jdani\\.vscode\\extensions\\vscjava.vscode-java-debug-0.59.0\\bundled\\scripts\\noConfigScripts"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Sala_Urgencias"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/w64devkit"
-        - "C:/Program Files (x86)/Sala_Urgencias"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    mode: "file"
-    variable: "src_in"
-    description: "Path to a file."
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: true
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "CMakeCXXCompilerId.cpp.in"
-    candidate_directories:
-      - "C:/w64devkit/share/cmake-4.3/Modules/"
-    found: "C:/w64devkit/share/cmake-4.3/Modules/CMakeCXXCompilerId.cpp.in"
-    search_context:
-      ENV{PATH}:
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\w64devkit\\bin"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Java\\jdk-24\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp\\"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\Program Files\\PostgreSQL\\17\\bin"
-        - "C:\\Program Files\\PostgreSQL\\16\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin"
-        - "C:\\Program Files\\PuTTY\\"
-        - "C:\\Users\\jdani\\.cargo\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\ghcup\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Users\\jdani\\AppData\\Roaming\\npm"
-        - "c:\\Users\\jdani\\.vscode\\extensions\\vscjava.vscode-java-debug-0.59.0\\bundled\\scripts\\noConfigScripts"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Sala_Urgencias"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/w64devkit"
-        - "C:/Program Files (x86)/Sala_Urgencias"
-  -
-    kind: "message-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    message: |
-      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
-      Compiler: C:/w64devkit/bin/c++.exe 
-      Build flags: 
-      Id flags:  
-      
-      The output was:
-      0
-      
-      
-      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
-      
-      The CXX compiler identification is GNU, found in:
-        C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/4.3.2/CompilerIdCXX/a.exe
-      
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    mode: "program"
-    variable: "CMAKE_CXX_COMPILER_AR"
-    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: false
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "gcc-ar-16.1"
-      - "gcc-ar-16"
-      - "gcc-ar16"
-      - "gcc-ar"
-    candidate_directories:
-      - "C:/w64devkit/bin/"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "C:/Windows/System32/"
-      - "C:/Windows/"
-      - "C:/Windows/System32/wbem/"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
-      - "C:/Windows/System32/OpenSSH/"
-      - "C:/Program Files/CMake/bin/"
-      - "C:/Program Files/Java/jdk-24/bin/"
-      - "C:/Program Files/Git/cmd/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/"
-      - "C:/Program Files/swipl/bin/"
-      - "C:/Program Files/nodejs/"
-      - "C:/Program Files/PostgreSQL/17/bin/"
-      - "C:/Program Files/PostgreSQL/16/bin/"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/"
-      - "C:/Program Files/PuTTY/"
-      - "C:/Users/jdani/.cargo/bin/"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/ghcup/bin/"
-      - "C:/Users/jdani/AppData/Roaming/npm/"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "C:/Program Files/bin/"
-      - "C:/Program Files/sbin/"
-      - "C:/Program Files/"
-      - "C:/Program Files (x86)/bin/"
-      - "C:/Program Files (x86)/sbin/"
-      - "C:/Program Files (x86)/"
-      - "C:/w64devkit/bin/"
-      - "C:/w64devkit/sbin/"
-      - "C:/w64devkit/"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/"
-      - "C:/Program Files (x86)/Sala_Urgencias/"
-    searched_directories:
-      - "C:/w64devkit/bin/gcc-ar-16.1.com"
-      - "C:/w64devkit/bin/gcc-ar-16.1.exe"
-      - "C:/w64devkit/bin/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.1"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.1.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.1.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.1"
-      - "C:/Windows/System32/gcc-ar-16.1.com"
-      - "C:/Windows/System32/gcc-ar-16.1.exe"
-      - "C:/Windows/System32/gcc-ar-16.1"
-      - "C:/Windows/gcc-ar-16.1.com"
-      - "C:/Windows/gcc-ar-16.1.exe"
-      - "C:/Windows/gcc-ar-16.1"
-      - "C:/Windows/System32/wbem/gcc-ar-16.1.com"
-      - "C:/Windows/System32/wbem/gcc-ar-16.1.exe"
-      - "C:/Windows/System32/wbem/gcc-ar-16.1"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.1.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.1.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.1"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16.1.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16.1.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16.1"
-      - "C:/Program Files/CMake/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/CMake/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/CMake/bin/gcc-ar-16.1"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16.1"
-      - "C:/Program Files/Git/cmd/gcc-ar-16.1.com"
-      - "C:/Program Files/Git/cmd/gcc-ar-16.1.exe"
-      - "C:/Program Files/Git/cmd/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16.1"
-      - "C:/Program Files/swipl/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/swipl/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/swipl/bin/gcc-ar-16.1"
-      - "C:/Program Files/nodejs/gcc-ar-16.1.com"
-      - "C:/Program Files/nodejs/gcc-ar-16.1.exe"
-      - "C:/Program Files/nodejs/gcc-ar-16.1"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16.1"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16.1"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16.1"
-      - "C:/Program Files/PuTTY/gcc-ar-16.1.com"
-      - "C:/Program Files/PuTTY/gcc-ar-16.1.exe"
-      - "C:/Program Files/PuTTY/gcc-ar-16.1"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16.1.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16.1"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.1"
-      - "C:/ghcup/bin/gcc-ar-16.1.com"
-      - "C:/ghcup/bin/gcc-ar-16.1.exe"
-      - "C:/ghcup/bin/gcc-ar-16.1"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16.1"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16.1.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16.1.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16.1"
-      - "C:/Program Files/bin/gcc-ar-16.1.com"
-      - "C:/Program Files/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files/bin/gcc-ar-16.1"
-      - "C:/Program Files/sbin/gcc-ar-16.1.com"
-      - "C:/Program Files/sbin/gcc-ar-16.1.exe"
-      - "C:/Program Files/sbin/gcc-ar-16.1"
-      - "C:/Program Files/gcc-ar-16.1.com"
-      - "C:/Program Files/gcc-ar-16.1.exe"
-      - "C:/Program Files/gcc-ar-16.1"
-      - "C:/Program Files (x86)/bin/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/bin/gcc-ar-16.1"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16.1"
-      - "C:/Program Files (x86)/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/gcc-ar-16.1"
-      - "C:/w64devkit/bin/gcc-ar-16.1.com"
-      - "C:/w64devkit/bin/gcc-ar-16.1.exe"
-      - "C:/w64devkit/bin/gcc-ar-16.1"
-      - "C:/w64devkit/sbin/gcc-ar-16.1.com"
-      - "C:/w64devkit/sbin/gcc-ar-16.1.exe"
-      - "C:/w64devkit/sbin/gcc-ar-16.1"
-      - "C:/w64devkit/gcc-ar-16.1.com"
-      - "C:/w64devkit/gcc-ar-16.1.exe"
-      - "C:/w64devkit/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16.1"
-      - "C:/w64devkit/bin/gcc-ar-16.com"
-      - "C:/w64devkit/bin/gcc-ar-16.exe"
-      - "C:/w64devkit/bin/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar-16"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar-16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar-16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar-16"
-      - "C:/Windows/System32/gcc-ar-16.com"
-      - "C:/Windows/System32/gcc-ar-16.exe"
-      - "C:/Windows/System32/gcc-ar-16"
-      - "C:/Windows/gcc-ar-16.com"
-      - "C:/Windows/gcc-ar-16.exe"
-      - "C:/Windows/gcc-ar-16"
-      - "C:/Windows/System32/wbem/gcc-ar-16.com"
-      - "C:/Windows/System32/wbem/gcc-ar-16.exe"
-      - "C:/Windows/System32/wbem/gcc-ar-16"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar-16"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ar-16"
-      - "C:/Program Files/CMake/bin/gcc-ar-16.com"
-      - "C:/Program Files/CMake/bin/gcc-ar-16.exe"
-      - "C:/Program Files/CMake/bin/gcc-ar-16"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar-16"
-      - "C:/Program Files/Git/cmd/gcc-ar-16.com"
-      - "C:/Program Files/Git/cmd/gcc-ar-16.exe"
-      - "C:/Program Files/Git/cmd/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar-16"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar-16"
-      - "C:/Program Files/swipl/bin/gcc-ar-16.com"
-      - "C:/Program Files/swipl/bin/gcc-ar-16.exe"
-      - "C:/Program Files/swipl/bin/gcc-ar-16"
-      - "C:/Program Files/nodejs/gcc-ar-16.com"
-      - "C:/Program Files/nodejs/gcc-ar-16.exe"
-      - "C:/Program Files/nodejs/gcc-ar-16"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar-16"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar-16"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar-16"
-      - "C:/Program Files/PuTTY/gcc-ar-16.com"
-      - "C:/Program Files/PuTTY/gcc-ar-16.exe"
-      - "C:/Program Files/PuTTY/gcc-ar-16"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar-16"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-16"
-      - "C:/ghcup/bin/gcc-ar-16.com"
-      - "C:/ghcup/bin/gcc-ar-16.exe"
-      - "C:/ghcup/bin/gcc-ar-16"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar-16"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar-16"
-      - "C:/Program Files/bin/gcc-ar-16.com"
-      - "C:/Program Files/bin/gcc-ar-16.exe"
-      - "C:/Program Files/bin/gcc-ar-16"
-      - "C:/Program Files/sbin/gcc-ar-16.com"
-      - "C:/Program Files/sbin/gcc-ar-16.exe"
-      - "C:/Program Files/sbin/gcc-ar-16"
-      - "C:/Program Files/gcc-ar-16.com"
-      - "C:/Program Files/gcc-ar-16.exe"
-      - "C:/Program Files/gcc-ar-16"
-      - "C:/Program Files (x86)/bin/gcc-ar-16.com"
-      - "C:/Program Files (x86)/bin/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/bin/gcc-ar-16"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16.com"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ar-16"
-      - "C:/Program Files (x86)/gcc-ar-16.com"
-      - "C:/Program Files (x86)/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/gcc-ar-16"
-      - "C:/w64devkit/bin/gcc-ar-16.com"
-      - "C:/w64devkit/bin/gcc-ar-16.exe"
-      - "C:/w64devkit/bin/gcc-ar-16"
-      - "C:/w64devkit/sbin/gcc-ar-16.com"
-      - "C:/w64devkit/sbin/gcc-ar-16.exe"
-      - "C:/w64devkit/sbin/gcc-ar-16"
-      - "C:/w64devkit/gcc-ar-16.com"
-      - "C:/w64devkit/gcc-ar-16.exe"
-      - "C:/w64devkit/gcc-ar-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar-16"
-      - "C:/w64devkit/bin/gcc-ar16.com"
-      - "C:/w64devkit/bin/gcc-ar16.exe"
-      - "C:/w64devkit/bin/gcc-ar16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ar16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ar16"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ar16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ar16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ar16"
-      - "C:/Windows/System32/gcc-ar16.com"
-      - "C:/Windows/System32/gcc-ar16.exe"
-      - "C:/Windows/System32/gcc-ar16"
-      - "C:/Windows/gcc-ar16.com"
-      - "C:/Windows/gcc-ar16.exe"
-      - "C:/Windows/gcc-ar16"
-      - "C:/Windows/System32/wbem/gcc-ar16.com"
-      - "C:/Windows/System32/wbem/gcc-ar16.exe"
-      - "C:/Windows/System32/wbem/gcc-ar16"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ar16"
-      - "C:/Windows/System32/OpenSSH/gcc-ar16.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ar16.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ar16"
-      - "C:/Program Files/CMake/bin/gcc-ar16.com"
-      - "C:/Program Files/CMake/bin/gcc-ar16.exe"
-      - "C:/Program Files/CMake/bin/gcc-ar16"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar16.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar16.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ar16"
-      - "C:/Program Files/Git/cmd/gcc-ar16.com"
-      - "C:/Program Files/Git/cmd/gcc-ar16.exe"
-      - "C:/Program Files/Git/cmd/gcc-ar16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ar16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ar16"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar16.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ar16"
-      - "C:/Program Files/swipl/bin/gcc-ar16.com"
-      - "C:/Program Files/swipl/bin/gcc-ar16.exe"
-      - "C:/Program Files/swipl/bin/gcc-ar16"
-      - "C:/Program Files/nodejs/gcc-ar16.com"
-      - "C:/Program Files/nodejs/gcc-ar16.exe"
-      - "C:/Program Files/nodejs/gcc-ar16"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar16.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar16.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ar16"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar16.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar16.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ar16"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar16.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar16.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ar16"
-      - "C:/Program Files/PuTTY/gcc-ar16.com"
-      - "C:/Program Files/PuTTY/gcc-ar16.exe"
-      - "C:/Program Files/PuTTY/gcc-ar16"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar16.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar16.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ar16"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar16.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar16.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ar16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ar16"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ar16"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar16"
-      - "C:/ghcup/bin/gcc-ar16.com"
-      - "C:/ghcup/bin/gcc-ar16.exe"
-      - "C:/ghcup/bin/gcc-ar16"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar16.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar16.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ar16"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar16.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar16.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ar16"
-      - "C:/Program Files/bin/gcc-ar16.com"
-      - "C:/Program Files/bin/gcc-ar16.exe"
-      - "C:/Program Files/bin/gcc-ar16"
-      - "C:/Program Files/sbin/gcc-ar16.com"
-      - "C:/Program Files/sbin/gcc-ar16.exe"
-      - "C:/Program Files/sbin/gcc-ar16"
-      - "C:/Program Files/gcc-ar16.com"
-      - "C:/Program Files/gcc-ar16.exe"
-      - "C:/Program Files/gcc-ar16"
-      - "C:/Program Files (x86)/bin/gcc-ar16.com"
-      - "C:/Program Files (x86)/bin/gcc-ar16.exe"
-      - "C:/Program Files (x86)/bin/gcc-ar16"
-      - "C:/Program Files (x86)/sbin/gcc-ar16.com"
-      - "C:/Program Files (x86)/sbin/gcc-ar16.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ar16"
-      - "C:/Program Files (x86)/gcc-ar16.com"
-      - "C:/Program Files (x86)/gcc-ar16.exe"
-      - "C:/Program Files (x86)/gcc-ar16"
-      - "C:/w64devkit/bin/gcc-ar16.com"
-      - "C:/w64devkit/bin/gcc-ar16.exe"
-      - "C:/w64devkit/bin/gcc-ar16"
-      - "C:/w64devkit/sbin/gcc-ar16.com"
-      - "C:/w64devkit/sbin/gcc-ar16.exe"
-      - "C:/w64devkit/sbin/gcc-ar16"
-      - "C:/w64devkit/gcc-ar16.com"
-      - "C:/w64devkit/gcc-ar16.exe"
-      - "C:/w64devkit/gcc-ar16"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ar16"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ar16"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ar16"
-      - "C:/w64devkit/bin/gcc-ar.com"
-    found: "C:/w64devkit/bin/gcc-ar.exe"
-    search_context:
-      ENV{PATH}:
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\w64devkit\\bin"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Java\\jdk-24\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp\\"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\Program Files\\PostgreSQL\\17\\bin"
-        - "C:\\Program Files\\PostgreSQL\\16\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin"
-        - "C:\\Program Files\\PuTTY\\"
-        - "C:\\Users\\jdani\\.cargo\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\ghcup\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Users\\jdani\\AppData\\Roaming\\npm"
-        - "c:\\Users\\jdani\\.vscode\\extensions\\vscjava.vscode-java-debug-0.59.0\\bundled\\scripts\\noConfigScripts"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Sala_Urgencias"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/w64devkit"
-        - "C:/Program Files (x86)/Sala_Urgencias"
-  -
-    kind: "find-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    mode: "program"
-    variable: "CMAKE_CXX_COMPILER_RANLIB"
-    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
-    settings:
-      SearchFramework: "NEVER"
-      SearchAppBundle: "NEVER"
-      CMAKE_FIND_USE_CMAKE_PATH: false
-      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
-      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
-      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
-      CMAKE_FIND_USE_INSTALL_PREFIX: true
-    names:
-      - "gcc-ranlib-16.1"
-      - "gcc-ranlib-16"
-      - "gcc-ranlib16"
-      - "gcc-ranlib"
-    candidate_directories:
-      - "C:/w64devkit/bin/"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/"
-      - "C:/Windows/System32/"
-      - "C:/Windows/"
-      - "C:/Windows/System32/wbem/"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
-      - "C:/Windows/System32/OpenSSH/"
-      - "C:/Program Files/CMake/bin/"
-      - "C:/Program Files/Java/jdk-24/bin/"
-      - "C:/Program Files/Git/cmd/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/"
-      - "C:/Program Files/swipl/bin/"
-      - "C:/Program Files/nodejs/"
-      - "C:/Program Files/PostgreSQL/17/bin/"
-      - "C:/Program Files/PostgreSQL/16/bin/"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/"
-      - "C:/Program Files/PuTTY/"
-      - "C:/Users/jdani/.cargo/bin/"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/"
-      - "C:/ghcup/bin/"
-      - "C:/Users/jdani/AppData/Roaming/npm/"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/"
-      - "C:/Program Files/bin/"
-      - "C:/Program Files/sbin/"
-      - "C:/Program Files/"
-      - "C:/Program Files (x86)/bin/"
-      - "C:/Program Files (x86)/sbin/"
-      - "C:/Program Files (x86)/"
-      - "C:/w64devkit/bin/"
-      - "C:/w64devkit/sbin/"
-      - "C:/w64devkit/"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/"
-      - "C:/Program Files (x86)/Sala_Urgencias/"
-    searched_directories:
-      - "C:/w64devkit/bin/gcc-ranlib-16.1.com"
-      - "C:/w64devkit/bin/gcc-ranlib-16.1.exe"
-      - "C:/w64devkit/bin/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.1"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.1"
-      - "C:/Windows/System32/gcc-ranlib-16.1.com"
-      - "C:/Windows/System32/gcc-ranlib-16.1.exe"
-      - "C:/Windows/System32/gcc-ranlib-16.1"
-      - "C:/Windows/gcc-ranlib-16.1.com"
-      - "C:/Windows/gcc-ranlib-16.1.exe"
-      - "C:/Windows/gcc-ranlib-16.1"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16.1.com"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16.1.exe"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16.1"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.1.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.1.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.1"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.1.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.1.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.1"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16.1.com"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16.1"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/nodejs/gcc-ranlib-16.1.com"
-      - "C:/Program Files/nodejs/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/nodejs/gcc-ranlib-16.1"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16.1.com"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16.1"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.1"
-      - "C:/ghcup/bin/gcc-ranlib-16.1.com"
-      - "C:/ghcup/bin/gcc-ranlib-16.1.exe"
-      - "C:/ghcup/bin/gcc-ranlib-16.1"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16.1"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16.1.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16.1.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16.1"
-      - "C:/Program Files/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/bin/gcc-ranlib-16.1"
-      - "C:/Program Files/sbin/gcc-ranlib-16.1.com"
-      - "C:/Program Files/sbin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/sbin/gcc-ranlib-16.1"
-      - "C:/Program Files/gcc-ranlib-16.1.com"
-      - "C:/Program Files/gcc-ranlib-16.1.exe"
-      - "C:/Program Files/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/gcc-ranlib-16.1"
-      - "C:/w64devkit/bin/gcc-ranlib-16.1.com"
-      - "C:/w64devkit/bin/gcc-ranlib-16.1.exe"
-      - "C:/w64devkit/bin/gcc-ranlib-16.1"
-      - "C:/w64devkit/sbin/gcc-ranlib-16.1.com"
-      - "C:/w64devkit/sbin/gcc-ranlib-16.1.exe"
-      - "C:/w64devkit/sbin/gcc-ranlib-16.1"
-      - "C:/w64devkit/gcc-ranlib-16.1.com"
-      - "C:/w64devkit/gcc-ranlib-16.1.exe"
-      - "C:/w64devkit/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16.1"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16.1.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16.1.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16.1"
-      - "C:/w64devkit/bin/gcc-ranlib-16.com"
-      - "C:/w64devkit/bin/gcc-ranlib-16.exe"
-      - "C:/w64devkit/bin/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib-16"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib-16"
-      - "C:/Windows/System32/gcc-ranlib-16.com"
-      - "C:/Windows/System32/gcc-ranlib-16.exe"
-      - "C:/Windows/System32/gcc-ranlib-16"
-      - "C:/Windows/gcc-ranlib-16.com"
-      - "C:/Windows/gcc-ranlib-16.exe"
-      - "C:/Windows/gcc-ranlib-16"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16.com"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16.exe"
-      - "C:/Windows/System32/wbem/gcc-ranlib-16"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib-16"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib-16"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/CMake/bin/gcc-ranlib-16"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib-16"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16.com"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16.exe"
-      - "C:/Program Files/Git/cmd/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib-16"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/swipl/bin/gcc-ranlib-16"
-      - "C:/Program Files/nodejs/gcc-ranlib-16.com"
-      - "C:/Program Files/nodejs/gcc-ranlib-16.exe"
-      - "C:/Program Files/nodejs/gcc-ranlib-16"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib-16"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib-16"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib-16"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16.com"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16.exe"
-      - "C:/Program Files/PuTTY/gcc-ranlib-16"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib-16"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-16"
-      - "C:/ghcup/bin/gcc-ranlib-16.com"
-      - "C:/ghcup/bin/gcc-ranlib-16.exe"
-      - "C:/ghcup/bin/gcc-ranlib-16"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib-16"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib-16"
-      - "C:/Program Files/bin/gcc-ranlib-16.com"
-      - "C:/Program Files/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files/bin/gcc-ranlib-16"
-      - "C:/Program Files/sbin/gcc-ranlib-16.com"
-      - "C:/Program Files/sbin/gcc-ranlib-16.exe"
-      - "C:/Program Files/sbin/gcc-ranlib-16"
-      - "C:/Program Files/gcc-ranlib-16.com"
-      - "C:/Program Files/gcc-ranlib-16.exe"
-      - "C:/Program Files/gcc-ranlib-16"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/bin/gcc-ranlib-16"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib-16"
-      - "C:/Program Files (x86)/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/gcc-ranlib-16"
-      - "C:/w64devkit/bin/gcc-ranlib-16.com"
-      - "C:/w64devkit/bin/gcc-ranlib-16.exe"
-      - "C:/w64devkit/bin/gcc-ranlib-16"
-      - "C:/w64devkit/sbin/gcc-ranlib-16.com"
-      - "C:/w64devkit/sbin/gcc-ranlib-16.exe"
-      - "C:/w64devkit/sbin/gcc-ranlib-16"
-      - "C:/w64devkit/gcc-ranlib-16.com"
-      - "C:/w64devkit/gcc-ranlib-16.exe"
-      - "C:/w64devkit/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib-16"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib-16"
-      - "C:/w64devkit/bin/gcc-ranlib16.com"
-      - "C:/w64devkit/bin/gcc-ranlib16.exe"
-      - "C:/w64devkit/bin/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/debugCommand/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Roaming/Code/User/globalStorage/github.copilot-chat/copilotCli/gcc-ranlib16"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
-      - "C:/Program Files/Common Files/Oracle/Java/javapath/gcc-ranlib16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/java8path/gcc-ranlib16"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Common Files/Oracle/Java/javapath/gcc-ranlib16"
-      - "C:/Windows/System32/gcc-ranlib16.com"
-      - "C:/Windows/System32/gcc-ranlib16.exe"
-      - "C:/Windows/System32/gcc-ranlib16"
-      - "C:/Windows/gcc-ranlib16.com"
-      - "C:/Windows/gcc-ranlib16.exe"
-      - "C:/Windows/gcc-ranlib16"
-      - "C:/Windows/System32/wbem/gcc-ranlib16.com"
-      - "C:/Windows/System32/wbem/gcc-ranlib16.exe"
-      - "C:/Windows/System32/wbem/gcc-ranlib16"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.com"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16.exe"
-      - "C:/Windows/System32/WindowsPowerShell/v1.0/gcc-ranlib16"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.com"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib16.exe"
-      - "C:/Windows/System32/OpenSSH/gcc-ranlib16"
-      - "C:/Program Files/CMake/bin/gcc-ranlib16.com"
-      - "C:/Program Files/CMake/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/CMake/bin/gcc-ranlib16"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib16.com"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/Java/jdk-24/bin/gcc-ranlib16"
-      - "C:/Program Files/Git/cmd/gcc-ranlib16.com"
-      - "C:/Program Files/Git/cmd/gcc-ranlib16.exe"
-      - "C:/Program Files/Git/cmd/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Python313/Scripts/gcc-ranlib16"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Steel Bank Common Lisp/gcc-ranlib16"
-      - "C:/Program Files/swipl/bin/gcc-ranlib16.com"
-      - "C:/Program Files/swipl/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/swipl/bin/gcc-ranlib16"
-      - "C:/Program Files/nodejs/gcc-ranlib16.com"
-      - "C:/Program Files/nodejs/gcc-ranlib16.exe"
-      - "C:/Program Files/nodejs/gcc-ranlib16"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib16.com"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/PostgreSQL/17/bin/gcc-ranlib16"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib16.com"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/PostgreSQL/16/bin/gcc-ranlib16"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib16.com"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/MySQL/MySQL Server 8.0/bin/gcc-ranlib16"
-      - "C:/Program Files/PuTTY/gcc-ranlib16.com"
-      - "C:/Program Files/PuTTY/gcc-ranlib16.exe"
-      - "C:/Program Files/PuTTY/gcc-ranlib16"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib16.com"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib16.exe"
-      - "C:/Users/jdani/.cargo/bin/gcc-ranlib16"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib16.com"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/MySQL/MySQL Shell 8.0/bin/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Python/Launcher/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Local/Microsoft/WindowsApps/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib16"
-      - "C:/ghcup/bin/gcc-ranlib16.com"
-      - "C:/ghcup/bin/gcc-ranlib16.exe"
-      - "C:/ghcup/bin/gcc-ranlib16"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib16.com"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib16.exe"
-      - "C:/Users/jdani/AppData/Roaming/npm/gcc-ranlib16"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib16.com"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib16.exe"
-      - "C:/Users/jdani/.vscode/extensions/vscjava.vscode-java-debug-0.59.0/bundled/scripts/noConfigScripts/gcc-ranlib16"
-      - "C:/Program Files/bin/gcc-ranlib16.com"
-      - "C:/Program Files/bin/gcc-ranlib16.exe"
-      - "C:/Program Files/bin/gcc-ranlib16"
-      - "C:/Program Files/sbin/gcc-ranlib16.com"
-      - "C:/Program Files/sbin/gcc-ranlib16.exe"
-      - "C:/Program Files/sbin/gcc-ranlib16"
-      - "C:/Program Files/gcc-ranlib16.com"
-      - "C:/Program Files/gcc-ranlib16.exe"
-      - "C:/Program Files/gcc-ranlib16"
-      - "C:/Program Files (x86)/bin/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/bin/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/bin/gcc-ranlib16"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/sbin/gcc-ranlib16"
-      - "C:/Program Files (x86)/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/gcc-ranlib16"
-      - "C:/w64devkit/bin/gcc-ranlib16.com"
-      - "C:/w64devkit/bin/gcc-ranlib16.exe"
-      - "C:/w64devkit/bin/gcc-ranlib16"
-      - "C:/w64devkit/sbin/gcc-ranlib16.com"
-      - "C:/w64devkit/sbin/gcc-ranlib16.exe"
-      - "C:/w64devkit/sbin/gcc-ranlib16"
-      - "C:/w64devkit/gcc-ranlib16.com"
-      - "C:/w64devkit/gcc-ranlib16.exe"
-      - "C:/w64devkit/gcc-ranlib16"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/bin/gcc-ranlib16"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/sbin/gcc-ranlib16"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib16.com"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib16.exe"
-      - "C:/Program Files (x86)/Sala_Urgencias/gcc-ranlib16"
-      - "C:/w64devkit/bin/gcc-ranlib.com"
-    found: "C:/w64devkit/bin/gcc-ranlib.exe"
-    search_context:
-      ENV{PATH}:
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand"
-        - "c:\\Users\\jdani\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli"
-        - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path"
-        - "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath"
-        - "C:\\WINDOWS\\system32"
-        - "C:\\WINDOWS"
-        - "C:\\WINDOWS\\System32\\Wbem"
-        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
-        - "C:\\WINDOWS\\System32\\OpenSSH\\"
-        - "C:\\w64devkit\\bin"
-        - "C:\\Program Files\\CMake\\bin"
-        - "C:\\Program Files\\Java\\jdk-24\\bin"
-        - "C:\\Program Files\\Git\\cmd"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp\\"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\nodejs\\"
-        - "C:\\Program Files\\PostgreSQL\\17\\bin"
-        - "C:\\Program Files\\PostgreSQL\\16\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin"
-        - "C:\\Program Files\\PuTTY\\"
-        - "C:\\Users\\jdani\\.cargo\\bin"
-        - "C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Python313\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Python\\Launcher\\"
-        - "C:\\Users\\jdani\\AppData\\Local\\Microsoft\\WindowsApps"
-        - "C:\\Users\\jdani\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
-        - "C:\\ghcup\\bin"
-        - "C:\\Program Files (x86)\\Steel Bank Common Lisp"
-        - "C:\\Program Files\\swipl\\bin"
-        - "C:\\Users\\jdani\\AppData\\Roaming\\npm"
-        - "c:\\Users\\jdani\\.vscode\\extensions\\vscjava.vscode-java-debug-0.59.0\\bundled\\scripts\\noConfigScripts"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Sala_Urgencias"
-      CMAKE_SYSTEM_PREFIX_PATH:
-        - "C:/Program Files"
-        - "C:/Program Files (x86)"
-        - "C:/w64devkit"
-        - "C:/Program Files (x86)/Sala_Urgencias"
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    checks:
-      - "Detecting CXX compiler ABI info"
-    directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr"
-    cmakeVariables:
-      CMAKE_CXX_FLAGS: ""
-      CMAKE_CXX_FLAGS_DEBUG: "-g"
-      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
-      CMAKE_CXX_STDLIB_MODULES_JSON: ""
-      CMAKE_EXE_LINKER_FLAGS: ""
-    buildResult:
-      variable: "CMAKE_CXX_ABI_COMPILED"
-      cached: true
-      stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr'
-        
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_44b52/fast
-        make  -f CMakeFiles\\cmTC_44b52.dir\\build.make CMakeFiles/cmTC_44b52.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr'
-        Building CXX object CMakeFiles/cmTC_44b52.dir/CMakeCXXCompilerABI.cpp.obj
-        C:\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp
-        Using built-in specs.
-        COLLECT_GCC=c++
-        Target: x86_64-w64-mingw32
-        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
-        Thread model: posix
-        Supported LTO compression algorithms: zlib
-        gcc version 16.1.0 (GCC) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\'
-         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_44b52.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccgfGmBK.s
-        GNU C++20 (GCC) version 16.1.0 (x86_64-w64-mingw32)
-        	compiled by GNU C version 16.1.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version none
-        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
-        ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"
-        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++"
-        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32"
-        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward"
-        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include"
-        ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed"
-        ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"
-        #include "..." search starts here:
-        #include <...> search starts here:
-         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++
-         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32
-         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward
-         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include
-         C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed
-         C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include
-        End of search list.
-        Compiler executable checksum: f7f6d01bf4e14c224f03d6f976a58854
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\'
-         as -v -o CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccgfGmBK.s
-        GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210
-        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
-        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_44b52.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_44b52.dir\\link.txt --verbose=1
-        Using built-in specs.
-        COLLECT_GCC=c++
-        COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe
-        Target: x86_64-w64-mingw32
-        Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c,c++,fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s
-        Thread model: posix
-        Supported LTO compression algorithms: zlib
-        gcc version 16.1.0 (GCC) 
-        COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../libexec/gcc/
-        LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/;C:/w64devkit/bin/../lib/gcc/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/;C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_44b52.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_44b52.'
-         C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_44b52.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_44b52.dir/objects.a --no-whole-archive --out-implib libcmTC_44b52.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
-        collect2 version 16.1.0
-        C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_44b52.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_44b52.dir/objects.a --no-whole-archive --out-implib libcmTC_44b52.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o
-        GNU ld (GNU Binutils) 2.46.0.20260210
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_44b52.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_44b52.'
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_44b52.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_44b52.dir/objects.a @CMakeFiles\\cmTC_44b52.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\c++.exe  -v -Wl,-v -Wl,--whole-archive CMakeFiles\\cmTC_44b52.dir/objects.a -Wl,--no-whole-archive -o cmTC_44b52.exe -Wl,--out-implib,libcmTC_44b52.dll.a -Wl,--major-image-version,0,--minor-image-version,0
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr'
-        
-      exitCode: 0
-  -
-    kind: "message-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    message: |
-      Parsed CXX implicit include dir info: rv=done
-        found start of include info
-        found start of implicit include info
-          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++]
-          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32]
-          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward]
-          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include]
-          add: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
-          add: [C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include]
-        end of search list found
-        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++]
-        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32]
-        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward]
-        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include]
-        collapse include dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
-        collapse include dir [C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include] ==> [C:/w64devkit/include]
-        implicit include dirs: [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed;C:/w64devkit/include]
-      
-      
-  -
-    kind: "message-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    message: |
-      Parsed CXX implicit link information:
-        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr']
-        ignore line: []
-        ignore line: [Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_44b52/fast]
-        ignore line: [make  -f CMakeFiles\\cmTC_44b52.dir\\build.make CMakeFiles/cmTC_44b52.dir/build]
-        ignore line: [make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-fzbijr']
-        ignore line: [Building CXX object CMakeFiles/cmTC_44b52.dir/CMakeCXXCompilerABI.cpp.obj]
-        ignore line: [C:\\w64devkit\\bin\\c++.exe   -v -o CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj -c C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp]
-        ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=c++]
-        ignore line: [Target: x86_64-w64-mingw32]
-        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
-        ignore line: [Thread model: posix]
-        ignore line: [Supported LTO compression algorithms: zlib]
-        ignore line: [gcc version 16.1.0 (GCC) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\']
-        ignore line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/cc1plus.exe -quiet -v -iprefix C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/ -isysroot C:/w64devkit/bin/../../w64devkit -D_REENTRANT C:\\w64devkit\\share\\cmake-4.3\\Modules\\CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles\\cmTC_44b52.dir\\ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -o C:\\Users\\jdani\\AppData\\Local\\Temp\\ccgfGmBK.s]
-        ignore line: [GNU C++20 (GCC) version 16.1.0 (x86_64-w64-mingw32)]
-        ignore line: [	compiled by GNU C version 16.1.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version none]
-        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
-        ignore line: [ignoring nonexistent directory "C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"]
-        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++"]
-        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32"]
-        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward"]
-        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include"]
-        ignore line: [ignoring duplicate directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed"]
-        ignore line: [ignoring nonexistent directory "C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../x86_64-w64-mingw32/include"]
-        ignore line: [#include "..." search starts here:]
-        ignore line: [#include <...> search starts here:]
-        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++]
-        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/x86_64-w64-mingw32]
-        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include/c++/backward]
-        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include]
-        ignore line: [ C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/include-fixed]
-        ignore line: [ C:/w64devkit/lib/gcc/../../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../include]
-        ignore line: [End of search list.]
-        ignore line: [Compiler executable checksum: f7f6d01bf4e14c224f03d6f976a58854]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\']
-        ignore line: [ as -v -o CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj C:\\Users\\jdani\\AppData\\Local\\Temp\\ccgfGmBK.s]
-        ignore line: [GNU assembler version 2.46.0 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.46.0.20260210]
-        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
-        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
-        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles\\cmTC_44b52.dir\\CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_44b52.exe]
-        ignore line: [C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_44b52.dir\\link.txt --verbose=1]
-        ignore line: [Using built-in specs.]
-        ignore line: [COLLECT_GCC=c++]
-        ignore line: [COLLECT_LTO_WRAPPER=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/lto-wrapper.exe]
-        ignore line: [Target: x86_64-w64-mingw32]
-        ignore line: [Configured with: /dl/gcc/configure --prefix=/w64devkit --with-sysroot=/w64devkit --with-native-system-header-dir=/include --target=x86_64-w64-mingw32 --host=x86_64-w64-mingw32 --enable-static --disable-shared --with-pic --with-gmp=/deps --with-mpc=/deps --with-mpfr=/deps --enable-languages=c c++ fortran --enable-libgomp --enable-threads=posix --enable-tls --enable-version-specific-runtime-libs --disable-libstdcxx-verbose --disable-dependency-tracking --disable-lto --disable-multilib --disable-nls --disable-win32-registry --enable-mingw-wildcard CFLAGS_FOR_TARGET=-O2 CXXFLAGS_FOR_TARGET=-O2 LDFLAGS_FOR_TARGET=-s CFLAGS=-O2 CXXFLAGS=-O2 LDFLAGS=-s]
-        ignore line: [Thread model: posix]
-        ignore line: [Supported LTO compression algorithms: zlib]
-        ignore line: [gcc version 16.1.0 (GCC) ]
-        ignore line: [COMPILER_PATH=C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/]
-        ignore line: [C:/w64devkit/bin/../libexec/gcc/]
-        ignore line: [LIBRARY_PATH=C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/]
-        ignore line: [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_44b52.exe' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_44b52.']
-        link line: [ C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_44b52.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_44b52.dir/objects.a --no-whole-archive --out-implib libcmTC_44b52.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
-          arg [C:/w64devkit/bin/../libexec/gcc/x86_64-w64-mingw32/16.1.0/collect2.exe] ==> ignore
-          arg [--sysroot=C:/w64devkit/bin/../../w64devkit] ==> ignore
-          arg [-m] ==> ignore
-          arg [i386pep] ==> ignore
-          arg [-Bdynamic] ==> search dynamic
-          arg [-o] ==> ignore
-          arg [cmTC_44b52.exe] ==> ignore
-          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o]
-          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
-          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0]
-          arg [-LC:/w64devkit/bin/../lib/gcc] ==> dir [C:/w64devkit/bin/../lib/gcc]
-          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib]
-          arg [-LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..]
-          arg [-v] ==> ignore
-          arg [--whole-archive] ==> ignore
-          arg [CMakeFiles\\cmTC_44b52.dir/objects.a] ==> ignore
-          arg [--no-whole-archive] ==> ignore
-          arg [--out-implib] ==> ignore
-          arg [libcmTC_44b52.dll.a] ==> ignore
-          arg [--major-image-version] ==> ignore
-          arg [0] ==> ignore
-          arg [--minor-image-version] ==> ignore
-          arg [0] ==> ignore
-          arg [-lstdc++] ==> lib [stdc++]
-          arg [-lmingw32] ==> lib [mingw32]
-          arg [-lgcc] ==> lib [gcc]
-          arg [-lmingwex] ==> lib [mingwex]
-          arg [-lmsvcrt] ==> lib [msvcrt]
-          arg [-lkernel32] ==> lib [kernel32]
-          arg [-lpthread] ==> lib [pthread]
-          arg [-ladvapi32] ==> lib [advapi32]
-          arg [-lshell32] ==> lib [shell32]
-          arg [-luser32] ==> lib [user32]
-          arg [-lkernel32] ==> lib [kernel32]
-          arg [-lmingw32] ==> lib [mingw32]
-          arg [-lgcc] ==> lib [gcc]
-          arg [-lmingwex] ==> lib [mingwex]
-          arg [-lmsvcrt] ==> lib [msvcrt]
-          arg [-lkernel32] ==> lib [kernel32]
-          arg [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o] ==> obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
-        ignore line: [collect2 version 16.1.0]
-        ignore line: [C:\\w64devkit\\bin/ld.exe --sysroot=C:/w64devkit/bin/../../w64devkit -m i386pep -Bdynamic -o cmTC_44b52.exe C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0 -LC:/w64devkit/bin/../lib/gcc -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib -LC:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../.. -v --whole-archive CMakeFiles\\cmTC_44b52.dir/objects.a --no-whole-archive --out-implib libcmTC_44b52.dll.a --major-image-version 0 --minor-image-version 0 -lstdc++ -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmingwex -lmsvcrt -lkernel32 C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
-        linker tool for 'CXX': C:/w64devkit/bin/ld.exe
-        remove lib [msvcrt]
-        remove lib [msvcrt]
-        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib/crt2.o] ==> [C:/w64devkit/lib/crt2.o]
-        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o]
-        collapse obj [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
-        collapse library dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0] ==> [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0]
-        collapse library dir [C:/w64devkit/bin/../lib/gcc] ==> [C:/w64devkit/lib/gcc]
-        collapse library dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../../../lib] ==> [C:/w64devkit/lib]
-        collapse library dir [C:/w64devkit/bin/../lib/gcc/x86_64-w64-mingw32/16.1.0/../../..] ==> [C:/w64devkit/lib]
-        implicit libs: [stdc++;mingw32;gcc;mingwex;kernel32;pthread;advapi32;shell32;user32;kernel32;mingw32;gcc;mingwex;kernel32]
-        implicit objs: [C:/w64devkit/lib/crt2.o;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtbegin.o;C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0/crtend.o]
-        implicit dirs: [C:/w64devkit/lib/gcc/x86_64-w64-mingw32/16.1.0;C:/w64devkit/lib/gcc;C:/w64devkit/lib]
-        implicit fwks: []
-      
-      
-  -
-    kind: "message-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
-      - "build/_deps/raylib-src/CMakeLists.txt:3 (project)"
-    message: |
-      Running the CXX compiler's linker: "C:/w64devkit/bin/ld.exe" "-v"
-      GNU ld (GNU Binutils) 2.46.0.20260210
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CheckCCompilerFlag.cmake:105 (cmake_check_compiler_flag)"
-      - "build/_deps/raylib-src/cmake/AddIfFlagCompiles.cmake:3 (CHECK_C_COMPILER_FLAG)"
-      - "build/_deps/raylib-src/cmake/CompilerFlags.cmake:5 (add_if_flag_compiles)"
-      - "build/_deps/raylib-src/CMakeLists.txt:27 (include)"
-    checks:
-      - "Performing Test COMPILER_HAS_THOSE_TOGGLES"
-    directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-l644n4"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-l644n4"
-    cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: ""
-      CMAKE_C_FLAGS: ""
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/cmake"
-    buildResult:
-      variable: "COMPILER_HAS_THOSE_TOGGLES"
-      cached: true
-      stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-l644n4'
-        
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_84e6a/fast
-        make  -f CMakeFiles\\cmTC_84e6a.dir\\build.make CMakeFiles/cmTC_84e6a.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-l644n4'
-        Building C object CMakeFiles/cmTC_84e6a.dir/src.c.obj
-        C:\\w64devkit\\bin\\cc.exe -DCOMPILER_HAS_THOSE_TOGGLES  -std=gnu11   -Werror=pointer-arith -o CMakeFiles\\cmTC_84e6a.dir\\src.c.obj -c C:\\Users\\jdani\\Documents\\5toSemestreIngSoftware\\analisisAlgoritmos\\ProyectoAlgoritmos_SalaUrgencias\\build\\CMakeFiles\\CMakeScratch\\TryCompile-l644n4\\src.c
-        Linking C executable cmTC_84e6a.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_84e6a.dir\\link.txt --verbose=1
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_84e6a.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_84e6a.dir/objects.a @CMakeFiles\\cmTC_84e6a.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\cc.exe -Wl,--whole-archive CMakeFiles\\cmTC_84e6a.dir/objects.a -Wl,--no-whole-archive -o cmTC_84e6a.exe -Wl,--out-implib,libcmTC_84e6a.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_84e6a.dir\\linkLibs.rsp
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-l644n4'
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
-      - "C:/w64devkit/share/cmake-4.3/Modules/FindThreads.cmake:226 (_threads_check_libc)"
-      - "build/_deps/raylib-src/src/external/glfw/CMakeLists.txt:60 (find_package)"
-    checks:
-      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
-    directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-lmvif2"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-lmvif2"
-    cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: ""
-      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/cmake;C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/src/external/glfw/CMake/modules"
-    buildResult:
-      variable: "CMAKE_HAVE_LIBC_PTHREAD"
-      cached: true
-      stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-lmvif2'
-        
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_70a65/fast
-        make  -f CMakeFiles\\cmTC_70a65.dir\\build.make CMakeFiles/cmTC_70a65.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-lmvif2'
-        Building C object CMakeFiles/cmTC_70a65.dir/src.c.obj
-        C:\\w64devkit\\bin\\cc.exe -DCMAKE_HAVE_LIBC_PTHREAD  -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -std=gnu99 -o CMakeFiles\\cmTC_70a65.dir\\src.c.obj -c C:\\Users\\jdani\\Documents\\5toSemestreIngSoftware\\analisisAlgoritmos\\ProyectoAlgoritmos_SalaUrgencias\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lmvif2\\src.c
-        Linking C executable cmTC_70a65.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_70a65.dir\\link.txt --verbose=1
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_70a65.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_70a65.dir/objects.a @CMakeFiles\\cmTC_70a65.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\cc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_70a65.dir/objects.a -Wl,--no-whole-archive -o cmTC_70a65.exe -Wl,--out-implib,libcmTC_70a65.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_70a65.dir\\linkLibs.rsp
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-lmvif2'
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CheckIncludeFile.cmake:174 (try_compile)"
-      - "build/_deps/raylib-src/src/external/glfw/src/CMakeLists.txt:274 (check_include_file)"
-    checks:
-      - "Looking for dinput.h"
-    directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-g18bk2"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-g18bk2"
-    cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: ""
-      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/cmake;C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/src/external/glfw/CMake/modules"
-    buildResult:
-      variable: "DINPUT_H_FOUND"
-      cached: true
-      stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-g18bk2'
-        
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_b1396/fast
-        make  -f CMakeFiles\\cmTC_b1396.dir\\build.make CMakeFiles/cmTC_b1396.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-g18bk2'
-        Building C object CMakeFiles/cmTC_b1396.dir/CheckIncludeFile.c.obj
-        C:\\w64devkit\\bin\\cc.exe   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -std=gnu99 -o CMakeFiles\\cmTC_b1396.dir\\CheckIncludeFile.c.obj -c C:\\Users\\jdani\\Documents\\5toSemestreIngSoftware\\analisisAlgoritmos\\ProyectoAlgoritmos_SalaUrgencias\\build\\CMakeFiles\\CMakeScratch\\TryCompile-g18bk2\\CheckIncludeFile.c
-        Linking C executable cmTC_b1396.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_b1396.dir\\link.txt --verbose=1
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_b1396.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_b1396.dir/objects.a @CMakeFiles\\cmTC_b1396.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\cc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_b1396.dir/objects.a -Wl,--no-whole-archive -o cmTC_b1396.exe -Wl,--out-implib,libcmTC_b1396.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_b1396.dir\\linkLibs.rsp
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-g18bk2'
-        
-      exitCode: 0
-  -
-    kind: "try_compile-v1"
-    backtrace:
-      - "C:/w64devkit/share/cmake-4.3/Modules/CheckIncludeFile.cmake:174 (try_compile)"
-      - "build/_deps/raylib-src/src/external/glfw/src/CMakeLists.txt:275 (check_include_file)"
-    checks:
-      - "Looking for xinput.h"
-    directories:
-      source: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-168dgs"
-      binary: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-168dgs"
-    cmakeVariables:
-      CMAKE_CXX_STDLIB_MODULES_JSON: ""
-      CMAKE_C_FLAGS: "-fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith "
-      CMAKE_C_FLAGS_DEBUG: "-g"
-      CMAKE_EXE_LINKER_FLAGS: ""
-      CMAKE_MODULE_PATH: "C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/cmake;C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/src/external/glfw/CMake/modules"
-    buildResult:
-      variable: "XINPUT_H_FOUND"
-      cached: true
-      stdout: |
-        Change Dir: 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-168dgs'
-        
-        Run Build Command(s): C:/w64devkit/bin/cmake.exe -E env VERBOSE=1 C:/w64devkit/bin/mingw32-make.exe -f Makefile cmTC_774a0/fast
-        make  -f CMakeFiles\\cmTC_774a0.dir\\build.make CMakeFiles/cmTC_774a0.dir/build
-        make[1]: Entering directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-168dgs'
-        Building C object CMakeFiles/cmTC_774a0.dir/CheckIncludeFile.c.obj
-        C:\\w64devkit\\bin\\cc.exe   -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -std=gnu99 -o CMakeFiles\\cmTC_774a0.dir\\CheckIncludeFile.c.obj -c C:\\Users\\jdani\\Documents\\5toSemestreIngSoftware\\analisisAlgoritmos\\ProyectoAlgoritmos_SalaUrgencias\\build\\CMakeFiles\\CMakeScratch\\TryCompile-168dgs\\CheckIncludeFile.c
-        Linking C executable cmTC_774a0.exe
-        C:\\w64devkit\\bin\\cmake.exe -E cmake_link_script CMakeFiles\\cmTC_774a0.dir\\link.txt --verbose=1
-        C:\\w64devkit\\bin\\cmake.exe -E rm -f CMakeFiles\\cmTC_774a0.dir/objects.a
-        C:\\w64devkit\\bin\\ar.exe qc CMakeFiles\\cmTC_774a0.dir/objects.a @CMakeFiles\\cmTC_774a0.dir\\objects1.rsp
-        C:\\w64devkit\\bin\\cc.exe -fno-strict-aliasing -Werror=implicit-function-declaration -Werror=pointer-arith   -Wl,--whole-archive CMakeFiles\\cmTC_774a0.dir/objects.a -Wl,--no-whole-archive -o cmTC_774a0.exe -Wl,--out-implib,libcmTC_774a0.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\\cmTC_774a0.dir\\linkLibs.rsp
-        make[1]: Leaving directory 'C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/CMakeFiles/CMakeScratch/TryCompile-168dgs'
-        
-      exitCode: 0
 ...

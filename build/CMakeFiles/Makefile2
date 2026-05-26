@@ -64,20 +64,24 @@ CMAKE_BINARY_DIR = C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgor
 # The main recursive "all" target.
 all: CMakeFiles/Sala_Urgencias.dir/all
 all: _deps/raylib-build/all
+all: src/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/Sala_Urgencias.dir/codegen
 codegen: _deps/raylib-build/codegen
+codegen: src/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
 preinstall: _deps/raylib-build/preinstall
+preinstall: src/preinstall
 .PHONY : preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/Sala_Urgencias.dir/clean
 clean: _deps/raylib-build/clean
+clean: src/clean
 .PHONY : clean
 
 #=============================================================================
@@ -161,11 +165,30 @@ _deps/raylib-build/raylib/external/glfw/src/clean: _deps/raylib-build/raylib/ext
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/clean
 
 #=============================================================================
+# Directory level rules for directory src
+
+# Recursive "all" directory target.
+src/all: src/CMakeFiles/src.dir/all
+.PHONY : src/all
+
+# Recursive "codegen" directory target.
+src/codegen: src/CMakeFiles/src.dir/codegen
+.PHONY : src/codegen
+
+# Recursive "preinstall" directory target.
+src/preinstall:
+.PHONY : src/preinstall
+
+# Recursive "clean" directory target.
+src/clean: src/CMakeFiles/src.dir/clean
+.PHONY : src/clean
+
+#=============================================================================
 # Target rules for target CMakeFiles/Sala_Urgencias.dir
 
 # All Build rule for target.
-CMakeFiles/Sala_Urgencias.dir/all: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/all
 CMakeFiles/Sala_Urgencias.dir/all: _deps/raylib-build/raylib/CMakeFiles/raylib.dir/all
+CMakeFiles/Sala_Urgencias.dir/all: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Sala_Urgencias.dir\build.make CMakeFiles/Sala_Urgencias.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Sala_Urgencias.dir\build.make CMakeFiles/Sala_Urgencias.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=1,2 "Built target Sala_Urgencias"
@@ -264,7 +287,7 @@ _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/glfw.dir/clean:
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/all:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=31 "Built target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=33 "Built target update_mappings"
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/all
 
 # Build rule for subdir invocation for target.
@@ -281,13 +304,45 @@ update_mappings: _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_m
 # codegen rule for target.
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=31 "Finished codegen for target update_mappings"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=33 "Finished codegen for target update_mappings"
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/codegen
 
 # clean rule for target.
 _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/clean:
 	$(MAKE) $(MAKESILENT) -f _deps\raylib-build\raylib\external\glfw\src\CMakeFiles\update_mappings.dir\build.make _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/clean
 .PHONY : _deps/raylib-build/raylib/external/glfw/src/CMakeFiles/update_mappings.dir/clean
+
+#=============================================================================
+# Target rules for target src/CMakeFiles/src.dir
+
+# All Build rule for target.
+src/CMakeFiles/src.dir/all:
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\src.dir\build.make src/CMakeFiles/src.dir/depend
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\src.dir\build.make src/CMakeFiles/src.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=31,32 "Built target src"
+.PHONY : src/CMakeFiles/src.dir/all
+
+# Build rule for subdir invocation for target.
+src/CMakeFiles/src.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 src/CMakeFiles/src.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles 0
+.PHONY : src/CMakeFiles/src.dir/rule
+
+# Convenience name for target.
+src: src/CMakeFiles/src.dir/rule
+.PHONY : src
+
+# codegen rule for target.
+src/CMakeFiles/src.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\src.dir\build.make src/CMakeFiles/src.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\jdani\Documents\5toSemestreIngSoftware\analisisAlgoritmos\ProyectoAlgoritmos_SalaUrgencias\build\CMakeFiles --progress-num=31,32 "Finished codegen for target src"
+.PHONY : src/CMakeFiles/src.dir/codegen
+
+# clean rule for target.
+src/CMakeFiles/src.dir/clean:
+	$(MAKE) $(MAKESILENT) -f src\CMakeFiles\src.dir\build.make src/CMakeFiles/src.dir/clean
+.PHONY : src/CMakeFiles/src.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

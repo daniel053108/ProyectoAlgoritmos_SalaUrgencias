@@ -1,5 +1,4 @@
 #crear dependencias
-
 cmake -B build -G "MinGW Makefiles"
 
 #compilar proyecto

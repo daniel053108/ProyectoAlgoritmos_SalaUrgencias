@@ -135,3 +135,19 @@ void destroyList(List* list){
         current = next;
     }
 }
+
+void* nextItem(List* list){
+    if(list->current == NULL){
+        list->current = list->head;
+        list->currentIdx = 0;
+    }else{
+        list->current = list->current->next;
+        list->currentIdx++;
+    }
+
+    if(list->current == NULL){
+        return NULL;
+    }
+
+    return list->current->item;
+}

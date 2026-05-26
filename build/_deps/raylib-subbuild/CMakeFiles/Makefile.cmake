@@ -10,10 +10,8 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/4.3.2/CMakeSystem.cmake"
   "CMakeLists.txt"
   "raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake"
-  "C:/w64devkit/share/cmake-4.3/Modules/CMakeDetermineSystem.cmake"
   "C:/w64devkit/share/cmake-4.3/Modules/CMakeGenericSystem.cmake"
   "C:/w64devkit/share/cmake-4.3/Modules/CMakeInitializeConfigs.cmake"
-  "C:/w64devkit/share/cmake-4.3/Modules/CMakeSystem.cmake.in"
   "C:/w64devkit/share/cmake-4.3/Modules/CMakeSystemSpecificInformation.cmake"
   "C:/w64devkit/share/cmake-4.3/Modules/CMakeSystemSpecificInitialize.cmake"
   "C:/w64devkit/share/cmake-4.3/Modules/ExternalProject.cmake"
@@ -38,7 +36,6 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
-  "CMakeFiles/4.3.2/CMakeSystem.cmake"
   "raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake"
   "raylib-populate-prefix/src/raylib-populate-stamp/download-raylib-populate.cmake"
   "raylib-populate-prefix/src/raylib-populate-stamp/verify-raylib-populate.cmake"

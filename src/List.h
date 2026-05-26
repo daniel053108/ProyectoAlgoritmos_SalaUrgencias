@@ -9,6 +9,8 @@ typedef struct _NodoItem{
 typedef struct _List{
     NodoItem* head;
     NodoItem* tail;
+    NodoItem* current;
+    int currentIdx;
     int cant_items;
     char* name;
 }List;
@@ -22,6 +24,7 @@ int isEmpty(List list);
 int inList(List list, void* item);
 void* itemOf(List list, int idx);
 int indexOf(List list, void* item);
+void* nextItem(List* list);
 int pushItemIn(List* list, void* item, int idx, int freeMemory);
 void destroyList(List* list);
 

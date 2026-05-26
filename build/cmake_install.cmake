@@ -40,6 +40,7 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-build/cmake_install.cmake")
+  include("C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src/cmake_install.cmake")
 
 endif()
 

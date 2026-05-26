@@ -62,7 +62,7 @@ CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
 CMAKE_CXX_STANDARD_LIBRARIES:STRING=-lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
 
 //C compiler
-CMAKE_C_COMPILER:FILEPATH=C:/w64devkit/bin/cc.exe
+CMAKE_C_COMPILER:STRING=C:/w64devkit/bin/cc.exe
 
 //A wrapper around 'ar' adding the appropriate '--plugin' option
 // for the GCC compiler
@@ -420,6 +420,15 @@ raylib_IS_TOP_LEVEL:STATIC=OFF
 //Value Computed by CMake
 raylib_SOURCE_DIR:STATIC=C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-src/src
 
+//Value Computed by CMake
+src_BINARY_DIR:STATIC=C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/src
+
+//Value Computed by CMake
+src_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+src_SOURCE_DIR:STATIC=C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/src
+
 
 ########################
 # INTERNAL cache entries
@@ -565,7 +574,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=5
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=6
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
