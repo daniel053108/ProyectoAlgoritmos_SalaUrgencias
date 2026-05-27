@@ -7,3 +7,4 @@ char* printNameDay(NameDay name);
 char* printNameWorkerType(WorkerType type);
 void initWorker(Worker* _worker, WorkerType type,const char* name);
 void initBank(Shift* _bank, int _cantDoctors, int _cantNurses);
+void printWorkers(Shift bank);

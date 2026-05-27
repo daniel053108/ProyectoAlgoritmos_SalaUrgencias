@@ -70,8 +70,9 @@ void initWorker(Worker* _worker, WorkerType type,const char* name){
     _worker->totalShifts = 0;
     _worker->lastDay = -1;
     _worker->type = type;
-    _worker->workedDayCount = -1;
+    _worker->workedDayCount = 0;
     _worker->totalShifts  =0;
+    _worker->lastShift = -1;
 
     for(int i =0;i < 7 ; i++){
         _worker->workedDays[i] = 0;
@@ -100,6 +101,20 @@ void initBank(Shift* bank, int cantDoctors, int cantNurses){
         initWorker(nurse, Enfermero, name);
         pushList(&bank->nurses, nurse);
     }
+}
+
+void printWorkers(Shift bank){
+    printf("===== DOCTORES =====\n");
+    for(int i =0; i < bank.doctors.cant_items; i++){
+        Worker* doctor = (Worker*)itemOf(bank.doctors, i);
+        printf("[%i] Nombre: %s\n",i+1,doctor->name);
+    }
+    printf("===== ENFEREMEROS =====\n");
+    for(int i =0; i < bank.nurses.cant_items; i++){
+        Worker* nurse = (Worker*)itemOf(bank.nurses, i);
+        printf("[%i] Nombre: %s\n",i+1,nurse->name);
+    }
+
 }
 
 
