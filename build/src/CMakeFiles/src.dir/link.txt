@@ -1,2 +1,0 @@
-C:\w64devkit\bin\ar.exe qc libsrc.a CMakeFiles/src.dir/List.c.obj
-C:\w64devkit\bin\ranlib.exe libsrc.a

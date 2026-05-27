@@ -17,10 +17,16 @@ typedef enum _NameDay{
 }NameDay;
 
 typedef struct _Worker{
-    char* name;
+    char name[30];
     WorkerType type;
-    uint8_t remaining_shift;
-}Worker;
+
+    int totalShifts;
+    int workedDays[7];
+    int workedDayCount;
+
+    int lastDay;
+    int lastShift;
+} Worker;
 
 typedef struct _Shift{
     List doctors;

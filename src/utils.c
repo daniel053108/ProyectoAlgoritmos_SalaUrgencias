@@ -1,4 +1,6 @@
 #include "utils.h"
+#include<string.h>
+#include<stdio.h>
 
 void initShift(Shift* _shift, char* rangeStart, char* rangeEnd){
     initList(&_shift->doctors, "Doctores");
@@ -60,22 +62,44 @@ char* printNameWorkerType(WorkerType type){
     }
 }
 
-void initWorker(Worker* _worker, WorkerType type){
-    _worker->name = "prueba";
-    _worker->remaining_shift = 5;
+void initWorker(Worker* _worker, WorkerType type,const char* name){
+    
+    strncpy(_worker->name, name, sizeof(_worker->name) - 1);
+    _worker->name[sizeof(_worker->name) - 1] = '\0';
+
+    _worker->totalShifts = 0;
+    _worker->lastDay = -1;
     _worker->type = type;
+    _worker->workedDayCount = -1;
+    _worker->totalShifts  =0;
+
+    for(int i =0;i < 7 ; i++){
+        _worker->workedDays[i] = 0;
+    }
 }
 
-void initBank(Shift* _bank, int _cantDoctors, int _cantNurses){
-    initShift(_bank, "0:00", "0:00");
-    for(int i = 0; i < _cantDoctors; i++){
-        Worker* doctor = (Worker*)malloc(sizeof(Worker));
-        initWorker(doctor, Doctor);
-        addNode(&_bank->doctors, doctor);
+void initBank(Shift* bank, int cantDoctors, int cantNurses){
+    initShift(bank, "0:00", "0:00");
+
+    for(int i = 0; i < cantDoctors; i++){
+        Worker* doctor = malloc(sizeof(Worker));
+
+        char name[30];
+        snprintf(name, sizeof(name), "Doctor %d", i + 1);
+
+        initWorker(doctor, Doctor, name);
+        pushList(&bank->doctors, doctor);
     }
-    for(int i = 0; i < _cantNurses; i++){
-        Worker* nurse = (Worker*)malloc(sizeof(Worker));
-        initWorker(nurse, Enfermero);
-        addNode(&_bank->nurses, nurse);
+
+    for(int i = 0; i < cantNurses; i++){
+        Worker* nurse = malloc(sizeof(Worker));
+
+        char name[30];
+        snprintf(name, sizeof(name), "Enfermero %d", i + 1);
+
+        initWorker(nurse, Enfermero, name);
+        pushList(&bank->nurses, nurse);
     }
 }
+
+

@@ -1,3 +1,4 @@
+#pragma once
 #include <stdlib.h>
 
 typedef struct _NodoItem{
@@ -26,5 +27,5 @@ void* itemOf(List list, int idx);
 int indexOf(List list, void* item);
 void* nextItem(List* list);
 int pushItemIn(List* list, void* item, int idx, int freeMemory);
-void destroyList(List* list);
+void destroyList(List* list, int freeitems);
 

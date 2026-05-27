@@ -1,7 +1,20 @@
 #include "raylib.h"
+#include<stdio.h>
+#include "src/utils.h"
+
 
 int main(void) {
-    const int screenWidth = 800;
+    Schedule schedule;
+    Shift bank;
+
+    initSchedule(&schedule,7);
+    initBank(&bank,4,8);
+    printf("Doctores en banco: %i", bank.doctors.cant_items);
+    printf("Enfermeros en banco: %i",bank.nurses.cant_items);
+
+
+
+    /*const int screenWidth = 800;
     const int screenHeight = 450;
 
     InitWindow(screenWidth, screenHeight, "Raylib en C Puro");
@@ -16,6 +29,6 @@ int main(void) {
     }
 
     CloseWindow();
-    
+    */
     return 0;
 }

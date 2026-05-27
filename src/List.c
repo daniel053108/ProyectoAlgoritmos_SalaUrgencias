@@ -5,6 +5,8 @@ void initList(List* list, char* listName){
     list->tail = NULL;
     list->cant_items = 0;
     list->name = listName;
+    list->current = NULL;
+    list->currentIdx =-1;
 }
 
 void pushList(List* list, void* item){
@@ -22,31 +24,56 @@ void pushList(List* list, void* item){
 }
 
 void* popList(List* list){
-    void* returnItem = list->tail->item;
-    NodoItem* newTail = list->tail->prev;
-    free(list->tail);
-    newTail->next = NULL;
-    list->tail = newTail;
+    if(list == NULL || list->tail == NULL){
+        return NULL;
+    }
+
+    NodoItem* oldTail = list->tail;
+    void* returnItem = oldTail->item;
+
+    list->tail = oldTail->prev;
+
+    if(list->tail != NULL){
+        list->tail->next = NULL;
+    }else{
+        list->head = NULL;
+    }
+
+    free(oldTail);
     list->cant_items--;
+
     return returnItem;
 }
 
 void* dequeue(List* list){
-    void* returnItem = list->head->item;
-    NodoItem* newHead = list->head->next;
-    free(list->head);
-    newHead->prev = NULL;
-    list->head = newHead;
+    if(list == NULL || list->head == NULL){
+        return NULL;
+    }
+
+    NodoItem* oldHead = list->head;
+    void* returnItem = oldHead->item;
+
+    list->head = oldHead->next;
+
+    if(list->head != NULL){
+        list->head->prev = NULL;
+    }else{
+        list->tail = NULL;
+    }
+
+    free(oldHead);
     list->cant_items--;
+
     return returnItem;
 }
 
 void* popIn(List* list, int idx){
-    if(idx >= list->cant_items || idx < 0){
+    if(list == NULL || idx >= list->cant_items || idx < 0){
         return NULL;
     }
 
     NodoItem* current = list->head;
+
     for(int i = 0; i < idx; i++){
         current = current->next;
     }
@@ -69,6 +96,13 @@ void* popIn(List* list, int idx){
         current->next->prev = current->prev;
     }
 
+    free(current);
+    list->cant_items--;
+
+    list->current = NULL;
+    list->currentIdx = -1;
+
+    return returnItem;
 }
 
 int isEmpty(List list){
@@ -125,15 +159,29 @@ int pushItemIn(List* list, void* item, int idx, int freeMemory){
     if(freeMemory)
         free(current->item);
     current->item = item;
+
+    return 1;
 }
 
-void destroyList(List* list){
+void destroyList(List* list, int freeItems){
     NodoItem* current = list->head;
+
     while(current != NULL){
         NodoItem* next = current->next;
+
+        if(freeItems && current->item != NULL){
+            free(current->item);
+        }
+
         free(current);
         current = next;
     }
+
+    list->head = NULL;
+    list->tail = NULL;
+    list->current = NULL;
+    list->currentIdx = -1;
+    list->cant_items = 0;
 }
 
 void* nextItem(List* list){

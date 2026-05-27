@@ -1,3 +1,0 @@
-C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-subbuild/CMakeFiles/raylib-populate.dir
-C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-subbuild/CMakeFiles/edit_cache.dir
-C:/Users/jdani/Documents/5toSemestreIngSoftware/analisisAlgoritmos/ProyectoAlgoritmos_SalaUrgencias/build/_deps/raylib-subbuild/CMakeFiles/rebuild_cache.dir
