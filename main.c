@@ -2,6 +2,7 @@
 #include<stdio.h>
 #include "src/utils.h"
 #include "src/solution_algorithms.h"
+#include "src/ui.h"
 
 
 int main(void) {
@@ -24,21 +25,21 @@ int main(void) {
     }
 
 
-    /*const int screenWidth = 800;
-    const int screenHeight = 450;
 
-    InitWindow(screenWidth, screenHeight, "Raylib en C Puro");
+    InitWindow(1400, 800, "Horario de sala de urgencias");
     SetTargetFPS(60);
 
     while (!WindowShouldClose()) {
 
         BeginDrawing();
-            ClearBackground(RAYWHITE);
-            DrawText("¡Raylib configurado en C correctamente!", 190, 200, 20, DARKGRAY);
+        ClearBackground(RAYWHITE);
+        DrawText("Horario semanal", 30, 20, 30, BLACK);
+        drawScheduleCalendar(&schedule,&bank);
+        drawWorkerLegend(&bank);
         EndDrawing();
     }
 
     CloseWindow();
-    */
+    
     return 0;
 }

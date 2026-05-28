@@ -177,6 +177,7 @@ Worker* selectBestWorker(List* workers, int dayIndex, int shiftIndex){
 */
 
 void assignWorkerToShift(Shift* shift , Worker* worker, int dayIndex, int shiftIndex){
+
     if(worker->type == Doctor){
         pushList(&shift->doctors,worker);
     }else{
